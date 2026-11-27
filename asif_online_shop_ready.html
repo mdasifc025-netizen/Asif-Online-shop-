@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Asif Online Shop</title>
+<style>
+:root{--p:#5945df;--dark:#17152d;--bg:#f5f6fb;--muted:#687386}*{box-sizing:border-box}body{margin:0;font-family:system-ui,"Noto Sans Bengali",sans-serif;color:#1c2435;background:var(--bg)}a{text-decoration:none;color:inherit}button,input,select,textarea{font:inherit}header{background:white;position:sticky;top:0;border-bottom:1px solid #e8e9f0;z-index:3}.nav{max-width:1100px;margin:auto;padding:15px 18px;display:flex;justify-content:space-between;align-items:center;gap:12px}.brand{font-size:20px;font-weight:900}.brand span{color:var(--p)}.btn{border:0;border-radius:11px;background:var(--p);color:#fff;padding:11px 16px;font-weight:750;cursor:pointer;display:inline-block}.btn.alt{background:#eeeaff;color:#4533bd}.wrap{max-width:1100px;margin:25px auto;padding:0 18px}.hero{padding:48px 6%;border-radius:24px;color:white;background:linear-gradient(115deg,#211a50,#5843d5,#a06af0)}.hero h1{font-size:clamp(30px,5vw,48px);margin:8px 0}.hero p{line-height:1.8;color:#e9e5ff}.tools{display:flex;gap:10px;margin:18px 0}.tools input,.tools select,.field{border:1px solid #dddfea;border-radius:10px;padding:11px;background:white;width:100%}.tools input{flex:1}.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}.card{background:#fff;border:1px solid #e8e9f0;border-radius:16px;overflow:hidden}.pic{height:155px;display:grid;place-items:center;background:#f0edff;font-size:55px}.pic img{width:100%;height:100%;object-fit:cover}.info{padding:13px}.info h3{margin:5px 0}.price{font-weight:850;margin:9px 0}.order{width:100%;border:1px solid #d8d1ff;background:#f4f1ff;color:#4935c8;border-radius:9px;padding:10px;font-weight:750;cursor:pointer}.muted{color:var(--muted);font-size:13px}.panel{background:white;border:1px solid #e5e6ee;border-radius:18px;padding:18px;margin:24px 0}.panel h2{margin-top:0}.row{display:flex;gap:10px;flex-wrap:wrap}.row>*{flex:1;min-width:140px}.hidden{display:none!important}.itemrow{display:flex;justify-content:space-between;align-items:center;border-top:1px solid #eee;padding:10px 0;gap:10px}.small{padding:7px 10px;font-size:13px}.danger{background:#ffecec;color:#a32323}.foot{background:var(--dark);color:white;padding:30px 18px;margin-top:45px}.footin{max-width:1100px;margin:auto}.adminlink{background:none;border:0;color:#c8c5e4;text-decoration:underline;cursor:pointer;padding:0}.status{padding:10px;background:#fff8df;border-radius:10px;color:#6e5410;font-size:13px;margin:12px 0}@media(max-width:800px){.grid{grid-template-columns:repeat(2,1fr)}}@media(max-width:420px){.tools{flex-direction:column}.pic{height:125px}.nav{padding:12px}.brand{font-size:17px}}
+</style></head>
+<body>
+<header><div class="nav"><a class="brand" href="#">ASIF <span>ONLINE SHOP</span></a><a class="btn" id="topContact" target="_blank" rel="noopener">যোগাযোগ</a></div></header>
+<main class="wrap">
+<section class="hero"><div class="muted" style="color:#ded8ff">WELCOME TO ASIF ONLINE SHOP</div><h1>আপনার পছন্দ,<br>এখন হাতের মুঠোয়।</h1><p>বাংলাদেশজুড়ে নানা ধরনের পণ্য দেখুন এবং Facebook-এ যোগাযোগ করে অর্ডার করুন।</p><a class="btn" style="background:white;color:#35258f" href="#products">পণ্য দেখুন ↓</a></section>
+<section id="products" style="margin-top:38px"><h2>আমাদের পণ্য</h2><div class="muted">পছন্দের পণ্য খুঁজে নিন</div><div class="tools"><input id="search" placeholder="পণ্য খুঁজুন…"><select id="cat"><option value="all">সব ক্যাটাগরি</option></select></div><div class="grid" id="grid"></div></section>
+<section class="panel"><h2>যোগাযোগ ও অর্ডার</h2><p class="muted">অর্ডার করতে পণ্যের নিচের বাটনে চাপ দিন। Facebook প্রোফাইল খুলবে; সেখান থেকে Message পাঠাতে পারবেন।</p><a class="btn" id="contactBtn" target="_blank" rel="noopener">Facebook-এ যোগাযোগ করুন</a></section>
+<section class="panel hidden" id="admin"><h2>দোকানের Admin Settings</h2><div class="status">এই সংস্করণের পরিবর্তন এই ব্রাউজার/ডিভাইসেই সংরক্ষিত হয়। সব ক্রেতার ডিভাইসে পরিবর্তন দেখাতে অনলাইন ডাটাবেস সংযোগ প্রয়োজন।</div>
+<h3>দোকানের তথ্য</h3><div class="row"><label>দোকানের নাম<input class="field" id="shopName"></label><label>Facebook Profile URL<input class="field" id="fbUrl"></label></div><button class="btn" id="saveSettings">তথ্য সংরক্ষণ</button>
+<h3 style="margin-top:25px">নতুন পণ্য যোগ করুন</h3><div class="row"><label>পণ্যের নাম<input class="field" id="pname" placeholder="যেমন: টি-শার্ট"></label><label>ক্যাটাগরি<input class="field" id="pcat" placeholder="যেমন: ফ্যাশন"></label><label>দাম (টাকা)<input class="field" id="pprice" placeholder="550"></label></div><label>ছবির URL (ঐচ্ছিক)<input class="field" id="pimage" placeholder="https://..."></label><button class="btn" id="addProduct" style="margin-top:10px">পণ্য যোগ করুন</button><div id="manageList" style="margin-top:15px"></div>
+</section>
+</main>
+<footer class="foot"><div class="footin"><b>ASIF ONLINE SHOP</b><p class="muted" style="color:#c7c5d9">বাংলাদেশ • অনলাইন শপিং</p><button class="adminlink" id="adminOpen">Admin Settings</button></div></footer>
+<script>
+const DEFAULT_FB='https://www.facebook.com/profile.php?id=61596549693215';
+const defaults=[
+{name:'স্টাইলিশ টি-শার্ট',cat:'ফ্যাশন',price:'৫৫০',emoji:'👕'},
+{name:'ওয়্যারলেস ইয়ারবাড',cat:'ইলেকট্রনিক্স',price:'১২০০',emoji:'🎧'},
+{name:'ক্যাজুয়াল ব্যাকপ্যাক',cat:'লাইফস্টাইল',price:'৯৫০',emoji:'🎒'},
+{name:'কিচেন সেট',cat:'ঘর ও রান্নাঘর',price:'৭৫০',emoji:'🍳'},
+{name:'স্পোর্টস জুতা',cat:'ফ্যাশন',price:'১৪৫০',emoji:'👟'},
+{name:'স্মার্ট ওয়াচ',cat:'ইলেকট্রনিক্স',price:'১৮৫০',emoji:'⌚'}
+];
+let products=JSON.parse(localStorage.getItem('asif_products')||'null')||defaults;
+let settings=JSON.parse(localStorage.getItem('asif_settings')||'null')||{name:'Asif Online Shop',fb:DEFAULT_FB};
+const $=id=>document.getElementById(id);
+function contactUrl(){return settings.fb||DEFAULT_FB}
+function applySettings(){$('topContact').href=contactUrl();$('contactBtn').href=contactUrl();document.title=settings.name+' | Online Shop';document.querySelector('.brand').innerHTML=settings.name.toUpperCase().replace('ONLINE SHOP','<span>ONLINE SHOP</span>')}
+function order(p){const u=contactUrl();window.open(u,'_blank','noopener')}
+function render(){let q=$('search').value.toLowerCase(),c=$('cat').value;let cats=[...new Set(products.map(p=>p.cat))];$('cat').innerHTML='<option value="all">সব ক্যাটাগরি</option>'+cats.map(x=>`<option>${x}</option>`).join('');$('cat').value=cats.includes(c)?c:'all';let list=products.filter(p=>(p.name+' '+p.cat).toLowerCase().includes(q)&&($('cat').value==='all'||p.cat===$('cat').value));$('grid').innerHTML=list.length?list.map(p=>`<article class="card"><div class="pic">${p.image?`<img src="${p.image}" alt="">`:p.emoji||'🛍️'}</div><div class="info"><div class="muted">${p.cat}</div><h3>${p.name}</h3><div class="price">৳ ${p.price}</div><button class="order" data-order="${encodeURIComponent(p.name)}">Facebook-এ অর্ডার</button></div></article>`).join(''):'<p>কোনো পণ্য পাওয়া যায়নি।</p>';$('manageList').innerHTML=products.map((p,i)=>`<div class="itemrow"><span>${p.name} — ৳ ${p.price}</span><button class="btn small danger" data-del="${i}">মুছুন</button></div>`).join('');}
+$('grid').addEventListener('click',e=>{let b=e.target.closest('[data-order]');if(b)order(decodeURIComponent(b.dataset.order))});
+$('search').addEventListener('input',render);$('cat').addEventListener('change',render);
+$('adminOpen').onclick=()=>{let pw=prompt('Admin password দিন');if(pw==='asif2026!'){ $('admin').classList.remove('hidden');$('shopName').value=settings.name;$('fbUrl').value=settings.fb;$('admin').scrollIntoView({behavior:'smooth'})}else if(pw!==null)alert('Password সঠিক নয়।')};
+$('saveSettings').onclick=()=>{settings={name:$('shopName').value.trim()||'Asif Online Shop',fb:$('fbUrl').value.trim()||DEFAULT_FB};localStorage.setItem('asif_settings',JSON.stringify(settings));applySettings();alert('এই ডিভাইসে তথ্য সংরক্ষিত হয়েছে।')};
+$('addProduct').onclick=()=>{let name=$('pname').value.trim(),cat=$('pcat').value.trim()||'অন্যান্য',price=$('pprice').value.trim();if(!name||!price){alert('পণ্যের নাম ও দাম লিখুন।');return}products.push({name,cat,price,emoji:'🛍️',image:$('pimage').value.trim()});localStorage.setItem('asif_products',JSON.stringify(products));['pname','pcat','pprice','pimage'].forEach(x=>$(x).value='');render();alert('পণ্য এই ডিভাইসে যোগ হয়েছে।')};
+$('manageList').addEventListener('click',e=>{let b=e.target.closest('[data-del]');if(b){products.splice(+b.dataset.del,1);localStorage.setItem('asif_products',JSON.stringify(products));render()}});
+applySettings();render();
+</script></body></html>
